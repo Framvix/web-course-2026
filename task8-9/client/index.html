@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zen-Money</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="main.js"></script>
+</head>
+<body>
+    <main>
+        <h1>Zen-Money</h1>
+        <p id="message" role="status"></p>
+        <h2>Операция</h2>
+        <form id="transaction-form">
+            <label>Сумма <input name="amount" type="number" min="0.01" step="0.01" required></label>
+            <label>Тип <select name="type"><option value="income">Доход</option><option value="expense">Расход</option></select></label>
+            <label>Категория <select name="category_id" required></select></label>
+            <label>Дата <input name="date" type="date" required></label>
+            <label>Комментарий <input name="comment" type="text"></label>
+            <button type="submit" id="save">Добавить</button>
+            <button type="button" id="cancel" hidden>Отмена</button>
+        </form>
+        <h2>Новая категория</h2>
+        <form id="category-form">
+            <label>Название <input name="name" required></label>
+            <label>Тип <select name="type"><option value="income">Доход</option><option value="expense">Расход</option></select></label>
+            <button type="submit">Создать</button>
+        </form>
+        <h2>Фильтры</h2>
+        <form id="filters">
+            <label>Тип <select name="type"><option value="">Все</option><option value="income">Доход</option><option value="expense">Расход</option></select></label>
+            <label>Категория <select name="category_id"><option value="">Все</option></select></label>
+            <label>С <input name="from" type="date"></label>
+            <label>По <input name="to" type="date"></label>
+            <button type="submit">Применить</button>
+        </form>
+        <p id="summary"></p>
+        <h2>Операции</h2>
+        <ul id="transactions"></ul>
+    </main>
+</body>
+</html>
