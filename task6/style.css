@@ -1,0 +1,4 @@
+body { margin: 20px; font-family: Arial, sans-serif; color: #222; }
+main { max-width: 420px; margin: auto; }
+canvas { display: block; max-width: 100%; border: 1px solid #999; }
+button { margin-top: 10px; padding: 8px 12px; font: inherit; }
