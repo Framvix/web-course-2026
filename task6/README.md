@@ -4,4 +4,4 @@
 
 Запуск: открыть `index.html` через Live Server или другой локальный HTTP-сервер.
 
-MVC: `model.js` хранит состояние и правила игры, `view.js` рисует Canvas и сообщения, `controller.js` обрабатывает клавиши, перезапуск и цикл `requestAnimationFrame`. `main.js` запускает приложение.
+MVC: `model.js` хранит состояние и правила игры, `view.js` рисует Canvas и сообщения, `controller.js` обрабатывает клавиши, перезапуск и цикл `requestAnimationFrame`. `script.js` запускает приложение.
