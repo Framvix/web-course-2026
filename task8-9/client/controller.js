@@ -6,6 +6,8 @@ export function startApp() {
     const model = createModel();
     const ui = createUI();
     let editingId = null;
+    const savedType = localStorage.getItem("zenMoneyFilterType");
+    if (["income", "expense"].includes(savedType)) ui.filters.elements.type.value = savedType;
 
     function filters() {
         const data = new FormData(ui.filters);
@@ -64,7 +66,11 @@ export function startApp() {
             ui.showMessage("");
         } catch (error) { ui.showMessage(error.message); }
     });
-    ui.filters.addEventListener("submit", event => { event.preventDefault(); refresh(); });
+    ui.filters.addEventListener("submit", event => {
+        event.preventDefault();
+        localStorage.setItem("zenMoneyFilterType", ui.filters.elements.type.value);
+        refresh();
+    });
     ui.list.addEventListener("click", async event => {
         const button = event.target.closest("button[data-action]");
         if (!button) return;
