@@ -12,6 +12,9 @@ export function createModel() {
             state.nextStart += posts.length;
             state.done = posts.length < 10 || state.nextStart >= 100;
             return true;
+        } catch (error) {
+            if (error instanceof TypeError) throw new Error("Проверьте подключение к интернету");
+            throw error;
         } finally {
             state.loading = false;
         }
