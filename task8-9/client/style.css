@@ -1,0 +1,11 @@
+body { margin: 20px; font-family: Arial, sans-serif; color: #222; }
+main { max-width: 720px; margin: auto; }
+form { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-bottom: 20px; }
+label { display: flex; flex-direction: column; gap: 4px; }
+input, select, button { padding: 6px; font: inherit; }
+ul { padding: 0; list-style: none; }
+li { border: 1px solid #ccc; padding: 10px; margin-bottom: 8px; }
+.income { color: green; }
+.expense { color: #c00; }
+li button { margin-left: 8px; }
+#message { color: #b00; }
